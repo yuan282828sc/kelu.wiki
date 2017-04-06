@@ -2,3 +2,4 @@
 select * from user_sys_privs
 获取有哪些用户在使用数据库 
 select username from v$session;
+查询当前用户下的所有的表  select * from user_tables ; 
