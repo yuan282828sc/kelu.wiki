@@ -1,0 +1,4 @@
+ 查询当前用户的权限信息
+select * from user_sys_privs
+获取有哪些用户在使用数据库 
+select username from v$session;
