@@ -3,3 +3,10 @@ select * from user_sys_privs
 获取有哪些用户在使用数据库 
 select username from v$session;
 查询当前用户下的所有的表  select * from user_tables ; 
+
+设置最大连接数：
+/*select count(*) from v$process;  */
+
+select value from v$parameter where name = 'processes';   
+
+/* alter system set processes = 500 scope = spfile;    */
